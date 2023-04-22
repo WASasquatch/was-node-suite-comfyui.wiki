@@ -31,3 +31,6 @@ PS; The `TAM_LOFI` model is a 50/50 mix of [LOFI](https://civitai.com/models/905
 
 ## FC-Fix (Face Crop Node Example)
 <img src="https://i.postimg.cc/3xyYTrdc/FC-Fix-Face-Crop-Node.png">
+
+## General Location Cropping and Pasting
+<img src="https://i.postimg.cc/kgKYxggK/General-Location-Cropping-and-Pasting.png">
