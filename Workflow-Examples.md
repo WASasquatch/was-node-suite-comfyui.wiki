@@ -28,3 +28,6 @@ PS; The `TAM_LOFI` model is a 50/50 mix of [LOFI](https://civitai.com/models/905
 
 ## Wildcards from Load Text File Dictionary
 <img src="https://i.postimg.cc/XJcY62rD/Wildcards-with-Dictionary-Text-File.png">
+
+## FC-Fix (Face Crop Node Example)
+<img src="https://i.postimg.cc/3xyYTrdc/FC-Fix-Face-Crop-Node.png">
