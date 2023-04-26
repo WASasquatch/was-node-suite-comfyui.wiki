@@ -24,6 +24,7 @@ PS; The `TAM_LOFI` model is a 50/50 mix of [LOFI](https://civitai.com/models/905
 <img src="https://i.postimg.cc/430zhxwT/Procedural-Rock-Seamless-Texture-Generator.png">
 
 ## Load Batch Imges - Incremental Images
+Be sure to set your batches under the `Extra options` checkbox menu. 
 <img src="https://i.postimg.cc/v8cNj4C5/Load-Image-Batch-Incremental-Images.png">
 
 ## Wildcards from Load Text File Dictionary
