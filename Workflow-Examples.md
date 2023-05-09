@@ -37,3 +37,6 @@ Be sure to set your batches under the `Extra options` checkbox menu.
 
 ## General Location Cropping and Pasting
 <img src="https://i.postimg.cc/kgKYxggK/General-Location-Cropping-and-Pasting.png">
+
+## CLIPSeg Basic Example
+<img src="https://i.postimg.cc/vbxtsJ83/CLIPSeg-Example.png">
