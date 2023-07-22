@@ -32,11 +32,11 @@ Be sure to set your batches under the `Extra options` checkbox menu.
 ## Wildcards from Load Text File Dictionary
 <img src="https://i.postimg.cc/XJcY62rD/Wildcards-with-Dictionary-Text-File.png">
 
-## FC-Fix (Face Crop Node Example)
-<img src="https://i.postimg.cc/3xyYTrdc/FC-Fix-Face-Crop-Node.png">
-
 ## General Location Cropping and Pasting
 <img src="https://i.postimg.cc/kgKYxggK/General-Location-Cropping-and-Pasting.png">
 
 ## CLIPSeg Basic Example
 <img src="https://i.postimg.cc/vbxtsJ83/CLIPSeg-Example.png">
+
+## CLIPSeg Face Restore
+<img src="https://user-images.githubusercontent.com/1151589/255343583-408d5983-1f90-41ad-b32d-38f2f5a8ceae.png">
