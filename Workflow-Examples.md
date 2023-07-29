@@ -2,7 +2,7 @@ Load these image workflows into ComfyUI by simply loading them as if they were a
 
 **NOTE**: GitHub caches wiki images so right-clicking and clicking "Save as..." won't work. Use the `download` link to save the original image from posting.cc.
 
-PS; The `TAM_LOFI` model is a 50/50 mix of [LOFI](https://civitai.com/models/9052/lofi) and [The Ally's Mix III: Revolutions](https://civitai.com/models/10752/the-allys-mix-iii-revolutions) (18+ model)
+> PS: The `TAM_LOFI` model is a 50/50 mix of [LOFI](https://civitai.com/models/9052/lofi) and [The Ally's Mix III: Revolutions](https://civitai.com/models/10752/the-allys-mix-iii-revolutions) (18+ model)
 
 ## Autumn Color Tone with Gradient Mapping ([download](https://i.postimg.cc/YkCmqBF8/Autumn-Gradient-Map-Example.png))
 <img src="https://i.postimg.cc/YkCmqBF8/Autumn-Gradient-Map-Example.png">
