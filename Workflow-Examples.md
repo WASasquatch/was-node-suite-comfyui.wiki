@@ -13,10 +13,10 @@ PS; The `TAM_LOFI` model is a 50/50 mix of [LOFI](https://civitai.com/models/905
 ## Bloom Image Workflow ([download](https://i.postimg.cc/t4h3nkP9/Bloom-Image-Workflow.png))
 <img src="https://i.postimg.cc/t4h3nkP9/Bloom-Image-Workflow.png">
 
-## Wildcard Replacement Workflow ([download](https://i.postimg.cc/TYkhPHCz/Wildcard-Replacement-Example.png)
+## Wildcard Replacement Workflow ([download](https://i.postimg.cc/TYkhPHCz/Wildcard-Replacement-Example.png))
 <img src="https://i.postimg.cc/TYkhPHCz/Wildcard-Replacement-Example.png">
 
-## High Pass Sharpening ([download](https://i.postimg.cc/250BnK5N/High-Pass-Sharpening.png)
+## High Pass Sharpening ([download](https://i.postimg.cc/250BnK5N/High-Pass-Sharpening.png))
 <img src="https://i.postimg.cc/250BnK5N/High-Pass-Sharpening.png">
 
 ## Procedural Rock Texture Generator ([download](https://i.postimg.cc/qvbK9vPC/Procedural-Rock-Texture-Generator.png))
