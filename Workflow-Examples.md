@@ -41,5 +41,5 @@ Be sure to set your batches under the `Extra options` checkbox menu.
 ## CLIPSeg Face Restore ([download](https://user-images.githubusercontent.com/1151589/255343583-408d5983-1f90-41ad-b32d-38f2f5a8ceae.png))
 <img src="https://user-images.githubusercontent.com/1151589/255343583-408d5983-1f90-41ad-b32d-38f2f5a8ceae.png">
 
-## Bus ([download](https://i.postimg.cc/4N9tMvQT/Comfy-UI-00767.png))
-<img src="https://i.postimg.cc/4N9tMvQT/Comfy-UI-00767.png">
+## Bus ([download](https://i.postimg.cc/DyyHPZrs/Screenshot-2023-10-04-001354.png)
+<img src="https://i.postimg.cc/DyyHPZrs/Screenshot-2023-10-04-001354.png">
