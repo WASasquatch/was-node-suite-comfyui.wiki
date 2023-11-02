@@ -25,7 +25,7 @@ Load these image workflows into ComfyUI by simply loading them as if they were a
 ## Procedural Rock **Seamless** Texture Generator ([download](https://i.postimg.cc/430zhxwT/Procedural-Rock-Seamless-Texture-Generator.png))
 <img src="https://i.postimg.cc/430zhxwT/Procedural-Rock-Seamless-Texture-Generator.png">
 
-## Load Batch Imges - Incremental Images ([download](https://i.postimg.cc/v8cNj4C5/Load-Image-Batch-Incremental-Images.png))
+## Load Batch Images - Incremental Images ([download](https://i.postimg.cc/v8cNj4C5/Load-Image-Batch-Incremental-Images.png))
 Be sure to set your batches under the `Extra options` checkbox menu.
 <img src="https://i.postimg.cc/v8cNj4C5/Load-Image-Batch-Incremental-Images.png">
 
